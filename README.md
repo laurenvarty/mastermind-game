@@ -1,2 +1,3 @@
 # mastermind-game
-Currently working on a 1p or 2p game of mastermind
+A digital one player version of the game mastermind, a similar concept to wordle
+but only with colours.
